@@ -46,30 +46,25 @@
     },
     {
       "date": "November 2026",
-      "text": "Awarded a BlueDot Rapid Grant ($4,400) for and to facilitate the Mercial AI Safety Initiative project.",
+      "text": "Accepted as a facilitator at the Mercial AI Safety Initiative for an LLM behavioral evaluation study and awarded a BlueDot Rapid Grant ($4,400) for the project.",
       "url": "",
       "linkText": "",
       "hoverText": "",
       "hoverNote": "",
       "links": [
         {
-          "text": "BlueDot Rapid Grant",
-          "url": "https://bluedot.org/grants/rapid"
+          "text": "Mercial AI Safety Initiative",
+          "url": "https://mercial.uk/fellowship"
         },
         {
-          "text": "Mercial AI Safety Initiative project",
+          "text": "LLM behavioral evaluation study",
           "url": "/research/#mercial"
+        },
+        {
+          "text": "BlueDot Rapid Grant",
+          "url": "https://bluedot.org/grants/rapid"
         }
       ]
-    },
-    {
-      "date": "October 2026",
-      "text": "Accepted as a facilitator at the Mercial AI Safety Initiative for an LLM behavioral evaluation study.",
-      "url": "https://mercial.uk/fellowship",
-      "linkText": "Mercial AI Safety Initiative",
-      "hoverText": "",
-      "hoverNote": "",
-      "links": []
     },
     {
       "date": "September 2026",
