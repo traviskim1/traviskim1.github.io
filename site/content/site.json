@@ -73,24 +73,6 @@
     },
     {
       "date": "October 2026",
-      "text": "Accepted to BlueDot Impact's AGI Strategy and Technical AI Safety courses.",
-      "url": "",
-      "linkText": "",
-      "hoverText": "",
-      "hoverNote": "",
-      "links": [
-        {
-          "text": "AGI Strategy",
-          "url": "https://bluedot.org/courses/agi-strategy"
-        },
-        {
-          "text": "Technical AI Safety",
-          "url": "https://bluedot.org/courses/technical-ai-safety"
-        }
-      ]
-    },
-    {
-      "date": "October 2026",
       "text": "Accepted as a facilitator at the Mercial AI Safety Initiative for an LLM behavioral evaluation study.",
       "url": "https://mercial.uk/fellowship",
       "linkText": "Mercial AI Safety Initiative",
