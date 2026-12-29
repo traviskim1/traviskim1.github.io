@@ -12,9 +12,9 @@
 }
 :root { --green: #479064; --lavender: #9DA3D7; --terracotta: #C78666; --background: #fcfcfa; --foreground: #282d2a; --primary: #326b49; --muted: #f0f1ed; --muted-foreground: #626963; --border: #dfe3dc; --radius: .5rem; }
 * { box-sizing: border-box; }
-/* The whole site is drawn at 80% on larger screens; phones keep full size so text stays readable.
+/* The whole site is drawn at 90% on larger screens; phones keep full size so text stays readable.
    Zooming html itself would misplace the pop-ups, which are positioned from on-screen coordinates. */
-@media(min-width: 621px) { html { --page-zoom: .8; } body > header, body > main, body > footer, [data-slot='popover-content'] { zoom: var(--page-zoom); } }
+@media(min-width: 621px) { html { --page-zoom: .9; } body > header, body > main, body > footer, [data-slot='popover-content'] { zoom: var(--page-zoom); } }
 body { margin: 0; background: var(--background); color: var(--foreground); font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
 a { color: var(--primary); text-decoration-thickness: 1px; text-underline-offset: 4px; }
 a:hover { text-decoration: underline; }
