@@ -220,8 +220,10 @@ a.project-card:hover h2 { text-decoration: underline; text-underline-offset: 4px
 .research-detail section { margin-bottom: 38px; }
 .research-detail section h2 { margin-bottom: 12px; }
 .research-detail section p { margin: 0 0 14px; }
+.research-detail section ol { list-style: decimal; margin: 0 0 14px; padding-left: 24px; }
+.research-detail section li { margin-bottom: 6px; padding-left: 4px; }
 .research-figures { display: grid; gap: 38px; margin-top: 20px; }
 .research-figures figure { margin: 0; min-width: 0; }
-.research-figures a { display: block; }
+.research-figures figure > a { display: block; }
 .research-figures .media-image { height: auto; object-fit: contain; border-radius: 3px; }
 .research-figures figcaption { font-size: 14px; line-height: 1.65; color: #606660; margin-top: 12px; }

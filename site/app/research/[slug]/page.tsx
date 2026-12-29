@@ -4,11 +4,21 @@ import { Media } from '@/components/media';
 import { RichText } from '@/components/rich-text';
 import { Authors, LinkIcon } from '@/components/research-parts';
 import { asset, detailedResearch, researchDates } from '@/lib/content';
+import type { ResearchFigure } from '@/lib/content';
 export const dynamicParams = false;
 export function generateStaticParams() { return detailedResearch.map(item => ({ slug: item.id })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   return { title: detailedResearch.find(item => item.id === slug)?.title || 'Project not found' };
+}
+function Figures({ figures }: { figures: ResearchFigure[] }) {
+  return <div className="research-figures">{figures.map(figure => <figure key={figure.src}><a href={asset(figure.src)} target="_blank" rel="noopener noreferrer" aria-label="Open figure at full size"><Media src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} /></a><figcaption><RichText text={figure.caption} /></figcaption></figure>)}</div>;
+}
+// A block whose lines all start "1) ", "2) " and so on is a numbered list; anything else is a paragraph.
+function Block({ text }: { text: string }) {
+  const lines = text.split('\n');
+  if (!lines.every(line => /^\d+\) /.test(line))) return <p><RichText text={text} /></p>;
+  return <ol>{lines.map(line => <li key={line}><RichText text={line.replace(/^\d+\) /, '')} /></li>)}</ol>;
 }
 export default async function ResearchDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -29,8 +39,8 @@ export default async function ResearchDetailPage({ params }: { params: Promise<{
       <div className="research-actions">{item.links.map(link => <a key={link.label} className="details-button" href={asset(link.url)} target="_blank" rel="noopener noreferrer"><LinkIcon label={link.label} size={16} />{link.label}</a>)}</div>
     </header>
     {showImage && <div className="detail-image" data-fit={item.coverFit || undefined}><Media src={item.image} alt={item.title} /></div>}
-    {item.sections.map(section => <section key={section.title}><h2>{section.title}</h2>{section.text.split('\n\n').map((paragraph, i) => <p key={i}><RichText text={paragraph} /></p>)}</section>)}
-    {figures.length > 0 && <section><h2>Figures and findings</h2><div className="research-figures">{figures.map(figure => <figure key={figure.src}><a href={asset(figure.src)} target="_blank" rel="noopener noreferrer" aria-label="Open figure at full size"><Media src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} /></a><figcaption><RichText text={figure.caption} /></figcaption></figure>)}</div></section>}
+    {item.sections.map(section => <section key={section.title}><h2>{section.title}</h2>{section.text.split('\n\n').map((block, i) => <Block key={i} text={block} />)}{section.figures && <Figures figures={section.figures} />}</section>)}
+    {figures.length > 0 && <section><h2>Figures and findings</h2><Figures figures={figures} /></section>}
     <a className="back-link bottom-back" href={asset('/research/')}>← Research</a>
   </main>;
 }

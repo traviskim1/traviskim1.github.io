@@ -3,7 +3,7 @@ export type Photo = { src: string; alt: string; date?: string; location?: string
 export type Project = Omit<(typeof data.projects)[number], 'photos' | 'results'> & { photos: Photo[]; location?: string; recap?: string; storySource?: string; results: { lift: string; result: string; kg?: number; lbs?: number; video?: string; poster?: string }[] };
 export type ResearchFigure = { src: string; alt: string; caption: string; width: number; height: number; wide: boolean };
 // `affiliations` runs parallel to `authors`; `sections` are the text blocks of the details page.
-export type ResearchItem = { id: string; title: string; status: string; start: string; end: string; authors: string[]; affiliations?: string[]; credit: string; image: string; coverFit: string; links: { label: string; url: string; showLabel?: boolean }[]; sections: { title: string; text: string }[]; figures?: ResearchFigure[]; publicationNote: string };
+export type ResearchItem = { id: string; title: string; status: string; start: string; end: string; authors: string[]; affiliations?: string[]; credit: string; image: string; coverFit: string; links: { label: string; url: string; showLabel?: boolean }[]; sections: { title: string; text: string; figures?: ResearchFigure[] }[]; figures?: ResearchFigure[]; publicationNote: string };
 export const site = data;
 // Hand-authored `date` wins over EXIF, so frames stripped of metadata can still be placed.
 const photoStamp = (photo: Photo) => {

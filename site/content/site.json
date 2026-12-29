@@ -205,7 +205,7 @@
         "Matt Groh",
         "Bharath Chandrasekaran"
       ],
-      "credit": "Three studies: behavioral, EEG, and a forthcoming neural benchmark of AI models.",
+      "credit": "",
       "image": "/media/research/voice-clones-e490f25e.webp",
       "coverFit": "",
       "links": [
@@ -218,15 +218,17 @@
       "sections": [
         {
           "title": "Overview",
-          "text": "This project consists of three studies: a behavioral study of whether people can be trained to detect AI voice clones, an EEG study of how the brain responds to human and voice-cloned speech, and a forthcoming neural benchmarking study of different AI models."
-        },
-        {
-          "title": "Why resilience to voice clones matters",
-          "text": "Voice clones are already used to hurt people. Scammers copy the voice of a loved one in distress to demand emergency money, or the voice of an executive to request a wire transfer. In 2025, the first year the FBI’s Internet Crime Complaint Center reported on AI-related crime, it received 22,364 complaints with more than $893 million in losses across all AI-related scams, including over $5 million lost to distress scams, in which voice cloning is used ([FBI IC3, 2025](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)).\n\nListeners are not well prepared for this. In one study, people judged a cloned voice to be the same person as the real speaker about 80% of the time, and correctly identified a voice as AI-generated only about 60% of the time ([Barrington et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11958761/)). A scam call has to be judged in the moment, by the person who picks up. It is therefore important to find ways to make people themselves more resilient to voice clones. We ask whether detection can be trained, who benefits most, and how the brain responds to cloned speech."
-        },
-        {
-          "title": "Voice clones for hearing health",
-          "text": "The same technology could also do a great deal of good. People with hidden hearing loss struggle to follow speech in noise even though their audiograms look normal, so standard hearing tests miss them and the condition is under-diagnosed ([systematic review, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11940875/)). Speech-in-noise tests can help reveal these difficulties, but recording new material is slow and costly, so existing tests often have only a few hundred utterances from a few speakers ([Shahidi et al., 2025](https://www.isca-archive.org/interspeech_2025/shahidi25_interspeech.pdf)).\n\nVoice cloning could remove that limit. Clinicians could generate speech covering a wide range of phonemes, words, and speakers, and customize it to the sounds a particular patient finds difficult. Early work is promising: some cloning models closely replicate a standard clinical speech test (Shahidi et al., 2025), and a French speech-in-noise self-test built with a synthetic voice has been validated in adults ([Génin et al., 2024](https://www.frontiersin.org/articles/10.3389/fauot.2024.1292949/full)). But cloned speech can also be easier to understand in noise than the human original ([Adank & Wang, 2026](https://publishing.aip.org/publications/latest-content/ai-voices-are-easier-to-understand-than-human-voices/)), so using it in the clinic depends on knowing how listeners and their brains process it differently."
+          "text": "This project consists of three studies:\n\n1) A behavioral study identifying individual differences in AI voice clone detection ability and a brief intervention to train people to be more perceptive of differences between AI and human speech.\n2) An electroencephalographic (EEG) study of neural responses to human and voice-cloned speech.\n3) An upcoming neural benchmarking study of different AI speech models.\n\nThis research is important because AI fraud and scams, supported by the misuse of AI voice clones, can lead to great financial damage. In 2025 the FBI reported over $893M in losses from AI-related scams ([FBI IC3, 2025](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). Furthermore, the [MIT AI Risk Initiative](https://airisk.mit.edu/priorities#finding-1) identifies AI fraud and scams as a substantial threat to humanity, similar in threat to “AI misalignment” and “loss of human agency.”",
+          "figures": [
+            {
+              "src": "/media/research/ai-risk-severity.webp",
+              "width": 1800,
+              "height": 1305,
+              "wide": false,
+              "alt": "Bar chart ranking 23 AI risks by expert-rated severity under business as usual, from negligible to severe. AI fraud and scams is rated just above substantial, next to AI misalignment and close to loss of human agency.",
+              "caption": "Expert severity ratings of AI risks under business as usual. Source: [MIT AI Risk Initiative](https://airisk.mit.edu/priorities#finding-1), AI Risk Repository Delphi expert survey, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+            }
+          ]
         },
         {
           "title": "Study 1: Behavioral",
