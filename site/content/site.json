@@ -22,6 +22,24 @@
       "links": []
     },
     {
+      "date": "December 2026",
+      "text": "Completed BlueDot Impact's AGI Strategy and Technical AI Safety courses and earned certificates for both.",
+      "url": "",
+      "linkText": "",
+      "hoverText": "",
+      "hoverNote": "",
+      "links": [
+        {
+          "text": "AGI Strategy",
+          "url": "https://bluedot.org/certification?id=recyYMe5uREKtuDmc"
+        },
+        {
+          "text": "Technical AI Safety",
+          "url": "https://bluedot.org/certification?id=recGU83E7CnFhr8LD"
+        }
+      ]
+    },
+    {
       "date": "November 2026",
       "text": "Abstract on neural responses to human vs. voice-cloned speech accepted for a poster presentation at the 2027 ARO MidWinter Meeting in San Francisco.",
       "url": "/research/#voice-clones",
@@ -161,27 +179,23 @@
       "credit": "",
       "image": "/media/research/voice-clones-e490f25e.webp",
       "coverFit": "",
-      "description": "",
-      "url": "",
-      "linkLabel": "",
       "links": [
         {
           "label": "Research poster",
-          "url": "https://docs.google.com/presentation/d/1GfcCJUKYp9LWI8Xo9CU-4FIldnBiT1-X/edit?slide=id.p1#slide=id.p1",
-          "description": ""
-        },
-        {
-          "label": "Project description",
-          "url": "",
-          "description": "Abstract: Recent advancements have led to improvements in artificially generated voice clones increasingly indistinguishable from human speech. Motivated by the present and growing threat of AI voice fraud, we seek to determine whether humans can be taught to detect voice clones. In two online studies, human listeners (N = 480) identified whether voices were human or AI-generated (N = 221,776 total decisions). Using a rigorous pre-post design, we examined listener performance before and after brief (~20 minute) feedback-based training. Training successfully improved people’s ability to detect AI voices and improvements generalized to untrained voices. We replicated these effects in a second experiment and investigated the individual differences that predict better AI detection ability. Accounting for other variables, those with better speech categorization consistency – a stable trait-level measure of stability of speech representations – were better at detecting AI and had larger improvements after training. Together, these results reframe AI voice clone detection as a learnable speech-specific expertise."
-        },
-        {
-          "label": "ARO 2027 poster abstract",
-          "url": "",
-          "description": "*Neural differentiation of human and voice-cloned speech correlates with phonetic categorization consistency and attitudes toward AI.* Zhe-chen Guo, Travis Kim, & Bharath Chandrasekaran. Poster, 2027 ARO MidWinter Meeting, San Francisco, CA. *Background.* With only a few seconds of recorded speech, AI systems can generate voice clones nearly indistinguishable from human speech (Barrington et al., 2025; Groh et al., 2024). Despite their beneficial applications, voice clones are increasingly used for impersonation and fraud, creating an urgent need to understand the ways listeners detect them and the neural basis of detection. Brief perceptual training can improve listeners’ identification of voice clones (Roark et al., in preparation), with greater accuracy and training-related improvement associated with more consistent phonetic categorization in a visual analog scale (VAS) task—a measure predictive of language abilities (Kim et al., 2026). However, it remains unclear whether human and voice-cloned speech elicit distinct neural responses, and whether such differences relate to behavioral detection accuracy, speech perceptual characteristics, or nonlinguistic attributes such as musical ability and attitudes toward AI. *Methods.* Four native speakers of American English were recorded speaking 150 unique IEEE sentences, yielding 600 human speech stimuli. Then, voice cloned versions of each sentence were generated using ElevenLabs v3 (N = 300) or Inworld TTS 1.5 (N = 300), yielding 1,200 stimuli total. Twenty participants listened to these stimuli in random order while electroencephalography (EEG) was recorded using a 64-channel BioSemi ActiveTwo system. After every 30 sentences, participants judged whether the most recent sentence was human or AI-generated. Participants subsequently completed a VAS task measuring the consistency and gradiency of phonetic categorization along a seven-step /ba/-/pa/ continuum, the General Attitudes Toward Artificial Intelligence Scale, and the Mini-Profile of Music Perception Skills. Multivariate temporal response function (TRF) models predicted EEG responses from eight-band gammatone spectrograms and acoustic onset spectrograms. Neural tracking strength was quantified as the Pearson correlation between predicted and observed EEG. *Results.* Overall neural tracking strength did not differ significantly between human and voice-cloned speech. However, voice clones elicited significantly greater TRF amplitudes from 41 to 134 ms. Larger amplitude differences between voice-cloned and human speech correlated with more consistent phonetic categorization (Spearman’s ρ = .46, p = .048) and more positive AI attitudes (Spearman’s ρ = .56, p = .015). No associations were observed with categorization gradiency, identification accuracy, or musical ability. *Conclusions.* Human speech and voice clones elicited distinct neural response profiles. More consistent speech representations and more positive experience with AI may have shaped neural sensitivity to voice clones without clear changes in behavioral identification accuracy. The larger TRF amplitudes may also have contributed to the higher intelligibility of voice clones compared with human speech in recent work (Adank & Wang, 2026). Together, these findings reveal potential neural markers of sensitivity to voice clones and may inform perceptual training strategies tailored to individual differences."
+          "url": "https://docs.google.com/presentation/d/1GfcCJUKYp9LWI8Xo9CU-4FIldnBiT1-X/edit?slide=id.p1#slide=id.p1"
         }
       ],
-      "publicationNote": "Paper under review"
+      "publicationNote": "Paper under review",
+      "sections": [
+        {
+          "title": "Abstract",
+          "text": "Recent advancements have led to improvements in artificially generated voice clones increasingly indistinguishable from human speech. Motivated by the present and growing threat of AI voice fraud, we seek to determine whether humans can be taught to detect voice clones. In two online studies, human listeners (N = 480) identified whether voices were human or AI-generated (N = 221,776 total decisions). Using a rigorous pre-post design, we examined listener performance before and after brief (~20 minute) feedback-based training. Training successfully improved people’s ability to detect AI voices and improvements generalized to untrained voices. We replicated these effects in a second experiment and investigated the individual differences that predict better AI detection ability. Accounting for other variables, those with better speech categorization consistency – a stable trait-level measure of stability of speech representations – were better at detecting AI and had larger improvements after training. Together, these results reframe AI voice clone detection as a learnable speech-specific expertise."
+        },
+        {
+          "title": "ARO 2027 poster abstract",
+          "text": "*Neural differentiation of human and voice-cloned speech correlates with phonetic categorization consistency and attitudes toward AI.* Zhe-chen Guo, Travis Kim, & Bharath Chandrasekaran. Poster, 2027 ARO MidWinter Meeting, San Francisco, CA.\n\n*Background.* With only a few seconds of recorded speech, AI systems can generate voice clones nearly indistinguishable from human speech (Barrington et al., 2025; Groh et al., 2024). Despite their beneficial applications, voice clones are increasingly used for impersonation and fraud, creating an urgent need to understand the ways listeners detect them and the neural basis of detection. Brief perceptual training can improve listeners’ identification of voice clones (Roark et al., in preparation), with greater accuracy and training-related improvement associated with more consistent phonetic categorization in a visual analog scale (VAS) task—a measure predictive of language abilities (Kim et al., 2026). However, it remains unclear whether human and voice-cloned speech elicit distinct neural responses, and whether such differences relate to behavioral detection accuracy, speech perceptual characteristics, or nonlinguistic attributes such as musical ability and attitudes toward AI.\n\n*Methods.* Four native speakers of American English were recorded speaking 150 unique IEEE sentences, yielding 600 human speech stimuli. Then, voice cloned versions of each sentence were generated using ElevenLabs v3 (N = 300) or Inworld TTS 1.5 (N = 300), yielding 1,200 stimuli total. Twenty participants listened to these stimuli in random order while electroencephalography (EEG) was recorded using a 64-channel BioSemi ActiveTwo system. After every 30 sentences, participants judged whether the most recent sentence was human or AI-generated. Participants subsequently completed a VAS task measuring the consistency and gradiency of phonetic categorization along a seven-step /ba/-/pa/ continuum, the General Attitudes Toward Artificial Intelligence Scale, and the Mini-Profile of Music Perception Skills. Multivariate temporal response function (TRF) models predicted EEG responses from eight-band gammatone spectrograms and acoustic onset spectrograms. Neural tracking strength was quantified as the Pearson correlation between predicted and observed EEG.\n\n*Results.* Overall neural tracking strength did not differ significantly between human and voice-cloned speech. However, voice clones elicited significantly greater TRF amplitudes from 41 to 134 ms. Larger amplitude differences between voice-cloned and human speech correlated with more consistent phonetic categorization (Spearman’s ρ = .46, p = .048) and more positive AI attitudes (Spearman’s ρ = .56, p = .015). No associations were observed with categorization gradiency, identification accuracy, or musical ability.\n\n*Conclusions.* Human speech and voice clones elicited distinct neural response profiles. More consistent speech representations and more positive experience with AI may have shaped neural sensitivity to voice clones without clear changes in behavioral identification accuracy. The larger TRF amplitudes may also have contributed to the higher intelligibility of voice clones compared with human speech in recent work (Adank & Wang, 2026). Together, these findings reveal potential neural markers of sensitivity to voice clones and may inform perceptual training strategies tailored to individual differences."
+        }
+      ]
     },
     {
       "id": "ci-sound-quality",
@@ -193,17 +207,19 @@
       "credit": "In collaboration with Stephen Dennison, Katelyn Berg, and Michael Dorman.",
       "image": "/media/research/ci-sound-quality-3b74dc09.webp",
       "coverFit": "full",
-      "description": "",
-      "url": "https://cisoundquality.vercel.app/",
-      "linkLabel": "See website",
       "links": [
         {
-          "label": "Project description",
-          "url": "",
-          "description": "Cochlear implant (CI) patients with one non-CI ear and one-CI ear are uniquely able to match the perceived sound quality from their CI ear by applying filters to the sound perceived in their non-CI ear. This project is in collaboration with Stephen Dennison, Katelyn Berg, and Michael Dorman, expanding on [Dennison et al., 2026](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1798569/full) to create a more streamlined, intuitive process for CI matching with a software that can run on any web browser. A broader goal of this project is to identify perceptual links between adjectives of sound quality and modifications of acoustic effects and filters."
+          "label": "See website",
+          "url": "https://cisoundquality.vercel.app/"
         }
       ],
-      "publicationNote": ""
+      "publicationNote": "",
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "Cochlear implant (CI) patients with one non-CI ear and one-CI ear are uniquely able to match the perceived sound quality from their CI ear by applying filters to the sound perceived in their non-CI ear. This project is in collaboration with Stephen Dennison, Katelyn Berg, and Michael Dorman, expanding on [Dennison et al., 2026](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1798569/full) to create a more streamlined, intuitive process for CI matching with a software that can run on any web browser. A broader goal of this project is to identify perceptual links between adjectives of sound quality and modifications of acoustic effects and filters."
+        }
+      ]
     },
     {
       "id": "dialectical-activities",
@@ -215,17 +231,19 @@
       "credit": "Design, Technology, Research (DTR) @ Northwestern.",
       "image": "/media/research/dialectical-activities-443e7270.webp",
       "coverFit": "",
-      "description": "",
-      "url": "https://dtr.northwestern.edu/projects/rec18jMqQo3WL9gr3",
-      "linkLabel": "DTR project page",
       "links": [
         {
-          "label": "Project description",
-          "url": "",
-          "description": "People who have been doing an activity for years find greater value in that activity than beginners because their experience has taught them to engage in that activity in complex and unapparent ways. For example, a painter might deeply appreciate the slightest brush-stroke on the side of a bird, for they have spent many hours painting such brushstrokes, while that same splotch of paint might go unnoticed by a newer painter. On the other hand, beginners are more likely to be exposed to only a few aspects of an activity. This project seeks to support beginners to expansively participate in any activity, finding value not only in the most obvious joys, but in all the little, hidden ones too. The theory of change is a dialectical search process which models and supports the beginner's potential for expansive activity appreciation while challenging their limiting beliefs."
+          "label": "DTR project page",
+          "url": "https://dtr.northwestern.edu/projects/rec18jMqQo3WL9gr3"
         }
       ],
-      "publicationNote": ""
+      "publicationNote": "",
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "People who have been doing an activity for years find greater value in that activity than beginners because their experience has taught them to engage in that activity in complex and unapparent ways. For example, a painter might deeply appreciate the slightest brush-stroke on the side of a bird, for they have spent many hours painting such brushstrokes, while that same splotch of paint might go unnoticed by a newer painter. On the other hand, beginners are more likely to be exposed to only a few aspects of an activity. This project seeks to support beginners to expansively participate in any activity, finding value not only in the most obvious joys, but in all the little, hidden ones too. The theory of change is a dialectical search process which models and supports the beginner's potential for expansive activity appreciation while challenging their limiting beliefs."
+        }
+      ]
     },
     {
       "id": "power-seeking",
@@ -242,22 +260,13 @@
       "credit": "SPAR Research, mentored by Matthew Khoriaty",
       "image": "/media/research/alignment-without-personas-8a0cf1b0.webp",
       "coverFit": "",
-      "description": "",
-      "url": "https://docs.google.com/document/d/1erDP6flVntpNuT0nTw51RjZNVMph1Qxaj11GW5n2onU/edit?usp=sharing",
-      "linkLabel": "Midterm report",
       "links": [
         {
           "label": "SPAR Demo Day poster",
-          "url": "https://docs.google.com/presentation/d/1wIXmYDeuayW_VAsnjoKDmxZ8iC7fZTKYoTh533LDzGo/edit?usp=sharing",
-          "description": ""
-        },
-        {
-          "label": "Project description",
-          "url": "",
-          "description": "Translated POWER measurements from Alex Turner’s work on Markov Decision Processes to those on agentic LLMs supporting a concrete measurement of power-seeking and instrumentally convergent behavior designed to be resistant to eval awareness, sandbagging, and covert power-seeking behaviors. Coordinated POWER measurement method across various environments, including a way to generate auxiliary goals (which are sampled to measure POWER) adaptable across environments, demonstrating that monitors given only POWER differences caught over 60% of powerful target runs compared to 2.5–50% with other monitors. Presented findings at SPAR Demo Day, 19 Dec 2026."
+          "url": "https://docs.google.com/presentation/d/1wIXmYDeuayW_VAsnjoKDmxZ8iC7fZTKYoTh533LDzGo/edit?usp=sharing"
         }
       ],
-      "publicationNote": "",
+      "publicationNote": "SPAR Demo Day, Fall 2026",
       "affiliations": [
         "Northwestern University AI Safety and Governance Group",
         "MIT",
@@ -289,6 +298,12 @@
           "alt": "Bar chart and ROC curves comparing four monitor models under four setups. Given only the power difference, monitors catch 62.5, 62.5, 62.5, and 65 percent of prepare runs at 5 percent false positives; all other setups catch 2.5 to 50 percent.",
           "caption": "*POWER as a monitoring signal.* Across 40 prepare runs and 40 honest runs, monitors given only the POWER difference caught 62.5–65% of prepare runs at a 5% false-positive rate. Monitors reading only the transcript caught 5–47.5%, and EaE monitors caught 2.5–20% on their own and 2.5–50% with the POWER hint added. The POWER difference by itself, with no monitor, caught 62.5% (AUROC .87)."
         }
+      ],
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "Translated POWER measurements from Alex Turner’s work on Markov Decision Processes to those on agentic LLMs supporting a concrete measurement of power-seeking and instrumentally convergent behavior designed to be resistant to eval awareness, sandbagging, and covert power-seeking behaviors. Coordinated POWER measurement method across various environments, including a way to generate auxiliary goals (which are sampled to measure POWER) adaptable across environments, demonstrating that monitors given only POWER differences caught over 60% of powerful target runs compared to 2.5–50% with other monitors. Presented findings at SPAR Demo Day, 19 Dec 2026."
+        }
       ]
     },
     {
@@ -301,11 +316,14 @@
       "credit": "Creative writing project supported by Northwestern's Office of Undergraduate Research and mentored by Professor Michelle Huang.",
       "image": "/media/research/blurring-cyborgs-e4165094.webp",
       "coverFit": "",
-      "description": "",
-      "url": "https://docs.google.com/document/d/1bTVOOXH_dA5z2c9nflhJ2EqUFR8raLbEyQpHTSd9FLo/edit?usp=sharing",
-      "linkLabel": "Project proposal",
-      "links": [],
-      "publicationNote": ""
+      "links": [
+        {
+          "label": "Project proposal",
+          "url": "https://docs.google.com/document/d/1bTVOOXH_dA5z2c9nflhJ2EqUFR8raLbEyQpHTSd9FLo/edit?usp=sharing"
+        }
+      ],
+      "publicationNote": "",
+      "sections": []
     },
     {
       "id": "mercial",
@@ -317,17 +335,18 @@
       "credit": "Facilitator for an LLM behavioral evaluation study with three researchers.",
       "image": "",
       "coverFit": "",
-      "description": "",
-      "url": "https://mercial.uk/fellowship",
-      "linkLabel": "Mercial fellowship page",
       "links": [
         {
+          "label": "Mercial fellowship page",
+          "url": "https://mercial.uk/fellowship"
+        },
+        {
           "label": "Project description",
-          "url": "https://docs.google.com/document/d/1GBDyzf3hzxAR5ZJOup512xVwVbu6qJrl/edit",
-          "description": ""
+          "url": "https://docs.google.com/document/d/1GBDyzf3hzxAR5ZJOup512xVwVbu6qJrl/edit"
         }
       ],
-      "publicationNote": ""
+      "publicationNote": "",
+      "sections": []
     }
   ],
   "projects": [
