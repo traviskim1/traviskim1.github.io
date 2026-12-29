@@ -14,7 +14,8 @@ const byDate = (photos: Photo[]) => photos.map((photo, index) => ({ photo, index
 export const projects = ([...data.projects] as Project[]).sort((a, b) => b.date.localeCompare(a.date)).map(project => project.category === 'Photography' ? { ...project, photos: byDate(project.photos) } : project);
 export const projectDate = (date: string) => new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${date}-01T00:00:00Z`));
 // Research leads with the most recently started work and ends with completed work; ties keep the order they were authored in.
-export const research = ([...data.research] as ResearchItem[]).sort((a, b) => Number(a.status === 'Completed') - Number(b.status === 'Completed') || b.start.localeCompare(a.start));
+// Shown in the order written in site.json.
+export const research = data.research as ResearchItem[];
 // A project gets a details page once it has at least one section of text.
 export const detailedResearch = research.filter(item => item.sections.length > 0);
 // An empty `end` means the work is still going, so the range is left open rather than guessing at "Present".

@@ -164,92 +164,6 @@
   ],
   "research": [
     {
-      "id": "voice-clones",
-      "title": "Humans can learn to detect AI voice clones",
-      "status": "Ongoing",
-      "start": "2026-01",
-      "end": "",
-      "authors": [
-        "Casey L. Roark",
-        "Travis Kim",
-        "Zhe-chen Guo",
-        "Matt Groh",
-        "Bharath Chandrasekaran"
-      ],
-      "credit": "",
-      "image": "/media/research/voice-clones-e490f25e.webp",
-      "coverFit": "",
-      "links": [
-        {
-          "label": "Research poster",
-          "url": "https://docs.google.com/presentation/d/1GfcCJUKYp9LWI8Xo9CU-4FIldnBiT1-X/edit?slide=id.p1#slide=id.p1"
-        }
-      ],
-      "publicationNote": "Paper under review",
-      "sections": [
-        {
-          "title": "Abstract",
-          "text": "Recent advancements have led to improvements in artificially generated voice clones increasingly indistinguishable from human speech. Motivated by the present and growing threat of AI voice fraud, we seek to determine whether humans can be taught to detect voice clones. In two online studies, human listeners (N = 480) identified whether voices were human or AI-generated (N = 221,776 total decisions). Using a rigorous pre-post design, we examined listener performance before and after brief (~20 minute) feedback-based training. Training successfully improved people’s ability to detect AI voices and improvements generalized to untrained voices. We replicated these effects in a second experiment and investigated the individual differences that predict better AI detection ability. Accounting for other variables, those with better speech categorization consistency – a stable trait-level measure of stability of speech representations – were better at detecting AI and had larger improvements after training. Together, these results reframe AI voice clone detection as a learnable speech-specific expertise."
-        },
-        {
-          "title": "ARO 2027 poster abstract",
-          "text": "*Neural differentiation of human and voice-cloned speech correlates with phonetic categorization consistency and attitudes toward AI.* Zhe-chen Guo, Travis Kim, & Bharath Chandrasekaran. Poster, 2027 ARO MidWinter Meeting, San Francisco, CA.\n\n*Background.* With only a few seconds of recorded speech, AI systems can generate voice clones nearly indistinguishable from human speech (Barrington et al., 2025; Groh et al., 2024). Despite their beneficial applications, voice clones are increasingly used for impersonation and fraud, creating an urgent need to understand the ways listeners detect them and the neural basis of detection. Brief perceptual training can improve listeners’ identification of voice clones (Roark et al., in preparation), with greater accuracy and training-related improvement associated with more consistent phonetic categorization in a visual analog scale (VAS) task—a measure predictive of language abilities (Kim et al., 2026). However, it remains unclear whether human and voice-cloned speech elicit distinct neural responses, and whether such differences relate to behavioral detection accuracy, speech perceptual characteristics, or nonlinguistic attributes such as musical ability and attitudes toward AI.\n\n*Methods.* Four native speakers of American English were recorded speaking 150 unique IEEE sentences, yielding 600 human speech stimuli. Then, voice cloned versions of each sentence were generated using ElevenLabs v3 (N = 300) or Inworld TTS 1.5 (N = 300), yielding 1,200 stimuli total. Twenty participants listened to these stimuli in random order while electroencephalography (EEG) was recorded using a 64-channel BioSemi ActiveTwo system. After every 30 sentences, participants judged whether the most recent sentence was human or AI-generated. Participants subsequently completed a VAS task measuring the consistency and gradiency of phonetic categorization along a seven-step /ba/-/pa/ continuum, the General Attitudes Toward Artificial Intelligence Scale, and the Mini-Profile of Music Perception Skills. Multivariate temporal response function (TRF) models predicted EEG responses from eight-band gammatone spectrograms and acoustic onset spectrograms. Neural tracking strength was quantified as the Pearson correlation between predicted and observed EEG.\n\n*Results.* Overall neural tracking strength did not differ significantly between human and voice-cloned speech. However, voice clones elicited significantly greater TRF amplitudes from 41 to 134 ms. Larger amplitude differences between voice-cloned and human speech correlated with more consistent phonetic categorization (Spearman’s ρ = .46, p = .048) and more positive AI attitudes (Spearman’s ρ = .56, p = .015). No associations were observed with categorization gradiency, identification accuracy, or musical ability.\n\n*Conclusions.* Human speech and voice clones elicited distinct neural response profiles. More consistent speech representations and more positive experience with AI may have shaped neural sensitivity to voice clones without clear changes in behavioral identification accuracy. The larger TRF amplitudes may also have contributed to the higher intelligibility of voice clones compared with human speech in recent work (Adank & Wang, 2026). Together, these findings reveal potential neural markers of sensitivity to voice clones and may inform perceptual training strategies tailored to individual differences."
-        }
-      ]
-    },
-    {
-      "id": "ci-sound-quality",
-      "title": "Cochlear Implant Sound Quality Matching",
-      "status": "Ongoing",
-      "start": "2026-05",
-      "end": "",
-      "authors": [],
-      "credit": "In collaboration with Stephen Dennison, Katelyn Berg, and Michael Dorman.",
-      "image": "/media/research/ci-sound-quality-3b74dc09.webp",
-      "coverFit": "full",
-      "links": [
-        {
-          "label": "See website",
-          "url": "https://cisoundquality.vercel.app/"
-        }
-      ],
-      "publicationNote": "",
-      "sections": [
-        {
-          "title": "Overview",
-          "text": "Cochlear implant (CI) patients with one non-CI ear and one-CI ear are uniquely able to match the perceived sound quality from their CI ear by applying filters to the sound perceived in their non-CI ear. This project is in collaboration with Stephen Dennison, Katelyn Berg, and Michael Dorman, expanding on [Dennison et al., 2026](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1798569/full) to create a more streamlined, intuitive process for CI matching with a software that can run on any web browser. A broader goal of this project is to identify perceptual links between adjectives of sound quality and modifications of acoustic effects and filters."
-        }
-      ]
-    },
-    {
-      "id": "dialectical-activities",
-      "title": "Dialectical Runway",
-      "status": "Ongoing",
-      "start": "2026-09",
-      "end": "",
-      "authors": [],
-      "credit": "Design, Technology, Research (DTR) @ Northwestern.",
-      "image": "/media/research/dialectical-activities-443e7270.webp",
-      "coverFit": "",
-      "links": [
-        {
-          "label": "Paper",
-          "url": "/papers/Dialectical-Runway.pdf"
-        },
-        {
-          "label": "DTR project page",
-          "url": "https://dtr.northwestern.edu/projects/rec18jMqQo3WL9gr3"
-        }
-      ],
-      "publicationNote": "",
-      "sections": [
-        {
-          "title": "Overview",
-          "text": "People who have been doing an activity for years find greater value in that activity than beginners because their experience has taught them to engage in that activity in complex and unapparent ways. For example, a painter might deeply appreciate the slightest brush-stroke on the side of a bird, for they have spent many hours painting such brushstrokes, while that same splotch of paint might go unnoticed by a newer painter. On the other hand, beginners are more likely to be exposed to only a few aspects of an activity. This project seeks to support beginners to expansively participate in any activity, finding value not only in the most obvious joys, but in all the little, hidden ones too. The theory of change is a dialectical search process which models and supports the beginner's potential for expansive activity appreciation while challenging their limiting beliefs."
-        }
-      ]
-    },
-    {
       "id": "power-seeking",
       "title": "Measuring the POWER-Seeking of LLM Agents with Attainable Utility",
       "status": "Ongoing",
@@ -262,8 +176,8 @@
         "Matthew Khoriaty"
       ],
       "credit": "SPAR Research, mentored by Matthew Khoriaty",
-      "image": "/media/research/alignment-without-personas-8a0cf1b0.webp",
-      "coverFit": "",
+      "image": "/media/research/power-method.webp",
+      "coverFit": "full",
       "links": [
         {
           "label": "SPAR Demo Day poster",
@@ -311,6 +225,123 @@
       ]
     },
     {
+      "id": "voice-clones",
+      "title": "Measuring the Neural and Behavioral Differences in AI Voice Clone Detection Ability and Training Methods",
+      "status": "Ongoing",
+      "start": "2026-01",
+      "end": "",
+      "authors": [
+        "Casey L. Roark",
+        "Travis Kim",
+        "Zhe-chen Guo",
+        "Matt Groh",
+        "Bharath Chandrasekaran"
+      ],
+      "credit": "Three studies: behavioral, EEG, and a forthcoming neural benchmark of AI models.",
+      "image": "/media/research/voice-clones-e490f25e.webp",
+      "coverFit": "",
+      "links": [
+        {
+          "label": "Research poster",
+          "url": "https://docs.google.com/presentation/d/1GfcCJUKYp9LWI8Xo9CU-4FIldnBiT1-X/edit?slide=id.p1#slide=id.p1"
+        }
+      ],
+      "publicationNote": "Behavioral paper under review",
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "This project consists of three studies: a behavioral study of whether people can be trained to detect AI voice clones, an EEG study of how the brain responds to human and voice-cloned speech, and a forthcoming neural benchmarking study of different AI models."
+        },
+        {
+          "title": "Study 1: Behavioral",
+          "text": "*Humans can learn to detect AI voice clones.* Casey L. Roark, Travis Kim, Zhe-chen Guo, Matt Groh, & Bharath Chandrasekaran. Paper under review.\n\nRecent advancements have led to improvements in artificially generated voice clones increasingly indistinguishable from human speech. Motivated by the present and growing threat of AI voice fraud, we seek to determine whether humans can be taught to detect voice clones. In two online studies, human listeners (N = 480) identified whether voices were human or AI-generated (N = 221,776 total decisions). Using a rigorous pre-post design, we examined listener performance before and after brief (~20 minute) feedback-based training. Training successfully improved people’s ability to detect AI voices and improvements generalized to untrained voices. We replicated these effects in a second experiment and investigated the individual differences that predict better AI detection ability. Accounting for other variables, those with better speech categorization consistency – a stable trait-level measure of stability of speech representations – were better at detecting AI and had larger improvements after training. Together, these results reframe AI voice clone detection as a learnable speech-specific expertise."
+        },
+        {
+          "title": "Study 2: EEG",
+          "text": "*Neural differentiation of human and voice-cloned speech correlates with phonetic categorization consistency and attitudes toward AI.* Zhe-chen Guo, Travis Kim, & Bharath Chandrasekaran. Poster, 2027 ARO MidWinter Meeting, San Francisco, CA.\n\n*Background.* With only a few seconds of recorded speech, AI systems can generate voice clones nearly indistinguishable from human speech (Barrington et al., 2025; Groh et al., 2024). Despite their beneficial applications, voice clones are increasingly used for impersonation and fraud, creating an urgent need to understand the ways listeners detect them and the neural basis of detection. Brief perceptual training can improve listeners’ identification of voice clones (Roark et al., in preparation), with greater accuracy and training-related improvement associated with more consistent phonetic categorization in a visual analog scale (VAS) task—a measure predictive of language abilities (Kim et al., 2026). However, it remains unclear whether human and voice-cloned speech elicit distinct neural responses, and whether such differences relate to behavioral detection accuracy, speech perceptual characteristics, or nonlinguistic attributes such as musical ability and attitudes toward AI.\n\n*Methods.* Four native speakers of American English were recorded speaking 150 unique IEEE sentences, yielding 600 human speech stimuli. Then, voice cloned versions of each sentence were generated using ElevenLabs v3 (N = 300) or Inworld TTS 1.5 (N = 300), yielding 1,200 stimuli total. Twenty participants listened to these stimuli in random order while electroencephalography (EEG) was recorded using a 64-channel BioSemi ActiveTwo system. After every 30 sentences, participants judged whether the most recent sentence was human or AI-generated. Participants subsequently completed a VAS task measuring the consistency and gradiency of phonetic categorization along a seven-step /ba/-/pa/ continuum, the General Attitudes Toward Artificial Intelligence Scale, and the Mini-Profile of Music Perception Skills. Multivariate temporal response function (TRF) models predicted EEG responses from eight-band gammatone spectrograms and acoustic onset spectrograms. Neural tracking strength was quantified as the Pearson correlation between predicted and observed EEG.\n\n*Results.* Overall neural tracking strength did not differ significantly between human and voice-cloned speech. However, voice clones elicited significantly greater TRF amplitudes from 41 to 134 ms. Larger amplitude differences between voice-cloned and human speech correlated with more consistent phonetic categorization (Spearman’s ρ = .46, p = .048) and more positive AI attitudes (Spearman’s ρ = .56, p = .015). No associations were observed with categorization gradiency, identification accuracy, or musical ability.\n\n*Conclusions.* Human speech and voice clones elicited distinct neural response profiles. More consistent speech representations and more positive experience with AI may have shaped neural sensitivity to voice clones without clear changes in behavioral identification accuracy. The larger TRF amplitudes may also have contributed to the higher intelligibility of voice clones compared with human speech in recent work (Adank & Wang, 2026). Together, these findings reveal potential neural markers of sensitivity to voice clones and may inform perceptual training strategies tailored to individual differences."
+        },
+        {
+          "title": "Study 3: Neural benchmarking",
+          "text": "A neural benchmarking study of different AI models. Forthcoming."
+        }
+      ]
+    },
+    {
+      "id": "mercial",
+      "title": "Latent Structure of Agentic Alignment Evals",
+      "status": "Ongoing",
+      "start": "2026-10",
+      "end": "",
+      "authors": [],
+      "credit": "Facilitator for an LLM behavioral evaluation study with three researchers.",
+      "image": "",
+      "coverFit": "",
+      "links": [
+        {
+          "label": "Mercial fellowship page",
+          "url": "https://mercial.uk/fellowship"
+        },
+        {
+          "label": "Project description",
+          "url": "https://docs.google.com/document/d/1GBDyzf3hzxAR5ZJOup512xVwVbu6qJrl/edit"
+        }
+      ],
+      "publicationNote": "",
+      "sections": []
+    },
+    {
+      "id": "dialectical-activities",
+      "title": "Dialectical Runway",
+      "status": "Ongoing",
+      "start": "2026-09",
+      "end": "",
+      "authors": [],
+      "credit": "Design, Technology, Research (DTR) @ Northwestern.",
+      "image": "/media/research/dialectical-activities-443e7270.webp",
+      "coverFit": "",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "/papers/Dialectical-Runway.pdf"
+        },
+        {
+          "label": "DTR project page",
+          "url": "https://dtr.northwestern.edu/projects/rec18jMqQo3WL9gr3"
+        }
+      ],
+      "publicationNote": "",
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "People who have been doing an activity for years find greater value in that activity than beginners because their experience has taught them to engage in that activity in complex and unapparent ways. For example, a painter might deeply appreciate the slightest brush-stroke on the side of a bird, for they have spent many hours painting such brushstrokes, while that same splotch of paint might go unnoticed by a newer painter. On the other hand, beginners are more likely to be exposed to only a few aspects of an activity. This project seeks to support beginners to expansively participate in any activity, finding value not only in the most obvious joys, but in all the little, hidden ones too. The theory of change is a dialectical search process which models and supports the beginner's potential for expansive activity appreciation while challenging their limiting beliefs."
+        }
+      ]
+    },
+    {
+      "id": "ci-sound-quality",
+      "title": "Cochlear Implant Sound Quality Matching",
+      "status": "Ongoing",
+      "start": "2026-05",
+      "end": "",
+      "authors": [],
+      "credit": "In collaboration with Stephen Dennison, Katelyn Berg, and Michael Dorman.",
+      "image": "/media/research/ci-sound-quality-3b74dc09.webp",
+      "coverFit": "full",
+      "links": [
+        {
+          "label": "See website",
+          "url": "https://cisoundquality.vercel.app/"
+        }
+      ],
+      "publicationNote": "",
+      "sections": [
+        {
+          "title": "Overview",
+          "text": "Cochlear implant (CI) patients with one non-CI ear and one-CI ear are uniquely able to match the perceived sound quality from their CI ear by applying filters to the sound perceived in their non-CI ear. This project is in collaboration with Stephen Dennison, Katelyn Berg, and Michael Dorman, expanding on [Dennison et al., 2026](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1798569/full) to create a more streamlined, intuitive process for CI matching with a software that can run on any web browser. A broader goal of this project is to identify perceptual links between adjectives of sound quality and modifications of acoustic effects and filters."
+        }
+      ]
+    },
+    {
       "id": "blurring-cyborgs",
       "title": "Blurring Cyborgs",
       "status": "Completed",
@@ -334,29 +365,6 @@
           "label": "Draft: Final chapter",
           "url": "/papers/Blurring-Cyborgs-Draft-Final-Chapter.pdf",
           "showLabel": true
-        }
-      ],
-      "publicationNote": "",
-      "sections": []
-    },
-    {
-      "id": "mercial",
-      "title": "Latent Structure of Agentic Alignment Evals",
-      "status": "Ongoing",
-      "start": "2026-10",
-      "end": "",
-      "authors": [],
-      "credit": "Facilitator for an LLM behavioral evaluation study with three researchers.",
-      "image": "",
-      "coverFit": "",
-      "links": [
-        {
-          "label": "Mercial fellowship page",
-          "url": "https://mercial.uk/fellowship"
-        },
-        {
-          "label": "Project description",
-          "url": "https://docs.google.com/document/d/1GBDyzf3hzxAR5ZJOup512xVwVbu6qJrl/edit"
         }
       ],
       "publicationNote": "",
@@ -1373,6 +1381,534 @@
       "description": "",
       "photos": [
         {
+          "src": "/media/2026-selects/12-15-26-morning-3-d353d2ae.webp",
+          "source": "Photography/2026 Selects/12-15-26-Morning-3.png",
+          "filename": "12-15-26-Morning-3.png",
+          "alt": "2026 Selects — 12-15-26-Morning-3.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/100",
+          "iso": "800",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5861,
+          "originalHeight": 3907,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:14 22:49:16.082-08:00",
+            "CreateDate": "2026:12:14 22:49:16.082-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/100",
+            "ISO": "800",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5861",
+            "ImageHeight": "3907"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-15-26-morning-419380f4.webp",
+          "source": "Photography/2026 Selects/12-15-26-Morning.png",
+          "filename": "12-15-26-Morning.png",
+          "alt": "2026 Selects — 12-15-26-Morning.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/100",
+          "iso": "125",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:14 22:50:04.269-08:00",
+            "CreateDate": "2026:12:14 22:50:04.269-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/100",
+            "ISO": "125",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "As Shot",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-master-26-e23de840.webp",
+          "source": "Photography/2026 Selects/12-16-26-Master-26.png",
+          "filename": "12-16-26-Master-26.png",
+          "alt": "2026 Selects — 12-16-26-Master-26.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/100",
+          "iso": "64",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5938,
+          "originalHeight": 3959,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 06:13:56.244-08:00",
+            "CreateDate": "2026:12:16 06:13:56.244-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/100",
+            "ISO": "64",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "As Shot",
+            "ImageWidth": "5938",
+            "ImageHeight": "3959"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-master-29-dd9f4bda.webp",
+          "source": "Photography/2026 Selects/12-16-26-Master-29.png",
+          "filename": "12-16-26-Master-29.png",
+          "alt": "2026 Selects — 12-16-26-Master-29.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/640",
+          "iso": "80",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 06:10:29.538-08:00",
+            "CreateDate": "2026:12:16 06:10:29.538-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/640",
+            "ISO": "80",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "As Shot",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-master-44-10c52e13.webp",
+          "source": "Photography/2026 Selects/12-16-26-Master-44.png",
+          "filename": "12-16-26-Master-44.png",
+          "alt": "2026 Selects — 12-16-26-Master-44.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/320",
+          "iso": "800",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5888,
+          "originalHeight": 3925,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 04:52:41.178-08:00",
+            "CreateDate": "2026:12:16 04:52:41.178-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/320",
+            "ISO": "800",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "As Shot",
+            "ImageWidth": "5888",
+            "ImageHeight": "3925"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-master-52-47b746ba.webp",
+          "source": "Photography/2026 Selects/12-16-26-Master-52.png",
+          "filename": "12-16-26-Master-52.png",
+          "alt": "2026 Selects — 12-16-26-Master-52.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/100",
+          "iso": "2500",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5591,
+          "originalHeight": 3727,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 04:12:49.895-08:00",
+            "CreateDate": "2026:12:16 04:12:49.895-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/100",
+            "ISO": "2500",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5591",
+            "ImageHeight": "3727"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-master-55-fffe7768.webp",
+          "source": "Photography/2026 Selects/12-16-26-Master-55.png",
+          "filename": "12-16-26-Master-55.png",
+          "alt": "2026 Selects — 12-16-26-Master-55.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/100",
+          "iso": "1250",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5879,
+          "originalHeight": 3919,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 04:07:24.336-08:00",
+            "CreateDate": "2026:12:16 04:07:24.336-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/100",
+            "ISO": "1250",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5879",
+            "ImageHeight": "3919"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-master-73-757ff687.webp",
+          "source": "Photography/2026 Selects/12-16-26-Master-73.png",
+          "filename": "12-16-26-Master-73.png",
+          "alt": "2026 Selects — 12-16-26-Master-73.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/320",
+          "iso": "1600",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 02:45:58.978-08:00",
+            "CreateDate": "2026:12:16 02:45:58.978-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/320",
+            "ISO": "1600",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-sensoji-6-079d3a00.webp",
+          "source": "Photography/2026 Selects/12-16-26-sensoji-6.png",
+          "filename": "12-16-26-sensoji-6.png",
+          "alt": "2026 Selects — 12-16-26-sensoji-6.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/40",
+          "iso": "1250",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5926,
+          "originalHeight": 3951,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 14:01:19.229-08:00",
+            "CreateDate": "2026:12:16 14:01:19.229-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/40",
+            "ISO": "1250",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5926",
+            "ImageHeight": "3951"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-16-26-sensoji-6d239783.webp",
+          "source": "Photography/2026 Selects/12-16-26-sensoji.png",
+          "filename": "12-16-26-sensoji.png",
+          "alt": "2026 Selects — 12-16-26-sensoji.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/80",
+          "iso": "500",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5894,
+          "originalHeight": 3929,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 14:15:07.138-08:00",
+            "CreateDate": "2026:12:16 14:15:07.138-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/80",
+            "ISO": "500",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5894",
+            "ImageHeight": "3929"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-17-26-19-36982fb8.webp",
+          "source": "Photography/2026 Selects/12_17_26-19.png",
+          "filename": "12_17_26-19.png",
+          "alt": "2026 Selects — 12_17_26-19.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/80",
+          "iso": "400",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:17 04:25:57.618-08:00",
+            "CreateDate": "2026:12:17 04:25:57.618-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/80",
+            "ISO": "400",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-17-26-34-f9e1d4c8.webp",
+          "source": "Photography/2026 Selects/12_17_26-34.png",
+          "filename": "12_17_26-34.png",
+          "alt": "2026 Selects — 12_17_26-34.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/50",
+          "iso": "100",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5646,
+          "originalHeight": 3764,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:17 04:17:40.194-08:00",
+            "CreateDate": "2026:12:17 04:17:40.194-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/50",
+            "ISO": "100",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5646",
+            "ImageHeight": "3764"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-17-26-7-ada5190b.webp",
+          "source": "Photography/2026 Selects/12_17_26-7.png",
+          "filename": "12_17_26-7.png",
+          "alt": "2026 Selects — 12_17_26-7.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/1000",
+          "iso": "3200",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5675,
+          "originalHeight": 3783,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:17 11:03:20.231-08:00",
+            "CreateDate": "2026:12:17 11:03:20.231-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/1000",
+            "ISO": "3200",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "As Shot",
+            "ImageWidth": "5675",
+            "ImageHeight": "3783"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-18-26-kanazawa-12-edd71374.webp",
+          "source": "Photography/2026 Selects/12_18_26-Kanazawa-12.png",
+          "filename": "12_18_26-Kanazawa-12.png",
+          "alt": "2026 Selects — 12_18_26-Kanazawa-12.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/200",
+          "iso": "1000",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5822,
+          "originalHeight": 3881,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:18 06:32:46.834-08:00",
+            "CreateDate": "2026:12:18 06:32:46.834-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/200",
+            "ISO": "1000",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5822",
+            "ImageHeight": "3881"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-18-26-kanazawa-31-f1125d7c.webp",
+          "source": "Photography/2026 Selects/12_18_26-Kanazawa-31.png",
+          "filename": "12_18_26-Kanazawa-31.png",
+          "alt": "2026 Selects — 12_18_26-Kanazawa-31.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/5",
+          "iso": "50",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:18 05:32:08.407-08:00",
+            "CreateDate": "2026:12:18 05:32:08.407-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/5",
+            "ISO": "50",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
+        },
+        {
+          "src": "/media/2026-selects/12-18-26-kanazawa-6-294c5510.webp",
+          "source": "Photography/2026 Selects/12_18_26-Kanazawa-6.png",
+          "filename": "12_18_26-Kanazawa-6.png",
+          "alt": "2026 Selects — 12_18_26-Kanazawa-6.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/200",
+          "iso": "500",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5791,
+          "originalHeight": 3861,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:18 07:12:52.482-08:00",
+            "CreateDate": "2026:12:18 07:12:52.482-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/200",
+            "ISO": "500",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5791",
+            "ImageHeight": "3861"
+          }
+        },
+        {
           "src": "/media/2026-selects/tk76654-7d71dfff.webp",
           "source": "Photography/2026 Selects/_TK76654.JPG",
           "filename": "_TK76654.JPG",
@@ -1784,6 +2320,39 @@
           "date": "2026-08-03"
         },
         {
+          "src": "/media/2026-selects/chi11-23-26-6-a09e2368.webp",
+          "source": "Photography/2026 Selects/chi11_23_26-6.png",
+          "filename": "chi11_23_26-6.png",
+          "alt": "2026 Selects — chi11_23_26-6.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/200",
+          "iso": "500",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:13 14:01:25.755-08:00",
+            "CreateDate": "2026:12:13 14:01:25.755-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/200",
+            "ISO": "500",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
+        },
+        {
           "src": "/media/2026-selects/der-a20e01b4.webp",
           "source": "Photography/2026 Selects/der.png",
           "filename": "der.png",
@@ -1828,6 +2397,105 @@
             "ImageHeight": "4000"
           },
           "date": "2026-08-02"
+        },
+        {
+          "src": "/media/2026-selects/jp12-14-26-plane-2-0e682b10.webp",
+          "source": "Photography/2026 Selects/jp12_14_26-plane-2.png",
+          "filename": "jp12_14_26-plane-2.png",
+          "alt": "2026 Selects — jp12_14_26-plane-2.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/320",
+          "iso": "80",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:14 06:28:27.565-08:00",
+            "CreateDate": "2026:12:14 06:28:27.565-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/320",
+            "ISO": "80",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
+        },
+        {
+          "src": "/media/2026-selects/jp12-15-26-bc40e171.webp",
+          "source": "Photography/2026 Selects/jp12_15_26.png",
+          "filename": "jp12_15_26.png",
+          "alt": "2026 Selects — jp12_15_26.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "0.3",
+          "iso": "200",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 5936,
+          "originalHeight": 3957,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:15 07:53:10.809-08:00",
+            "CreateDate": "2026:12:15 07:53:10.809-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "0.3",
+            "ISO": "200",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "Custom",
+            "ImageWidth": "5936",
+            "ImageHeight": "3957"
+          }
+        },
+        {
+          "src": "/media/2026-selects/jp12-16-26-master-daf93485.webp",
+          "source": "Photography/2026 Selects/jp12_16_26-master.png",
+          "filename": "jp12_16_26-master.png",
+          "alt": "2026 Selects — jp12_16_26-master.png",
+          "location": "",
+          "camera": "Panasonic DC-S5",
+          "lens": "",
+          "focalLength": "",
+          "aperture": "",
+          "shutterSpeed": "1/1250",
+          "iso": "50",
+          "caption": "",
+          "width": 1800,
+          "height": 1200,
+          "originalWidth": 6000,
+          "originalHeight": 4000,
+          "metadata": {
+            "DateTimeOriginal": "2026:12:16 06:28:14.499-08:00",
+            "CreateDate": "2026:12:16 06:28:14.499-08:00",
+            "Make": "Panasonic",
+            "Model": "DC-S5",
+            "ExposureTime": "1/1250",
+            "ISO": "50",
+            "ExposureProgram": "Manual",
+            "ExposureCompensation": "0",
+            "MeteringMode": "Multi-segment",
+            "Flash": "Off, Did not fire",
+            "WhiteBalance": "As Shot",
+            "ImageWidth": "6000",
+            "ImageHeight": "4000"
+          }
         },
         {
           "src": "/media/2026-selects/lakefill-37-f288abef.webp",

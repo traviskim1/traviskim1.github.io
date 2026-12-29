@@ -4,385 +4,525 @@ For each image, supply a short blurb and location where missing. Keep the source
 
 ## 2026 Selects
 
-### 001 — _TK76654.JPG
+### 001 — 12-15-26-Morning-3.png
+- File: `Photography/2026 Selects/12-15-26-Morning-3.png`
+- Preview: [image](../public/media/2026-selects/12-15-26-morning-3-d353d2ae.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/100 · 800
+- Blurb: Pending
+
+### 002 — 12-15-26-Morning.png
+- File: `Photography/2026 Selects/12-15-26-Morning.png`
+- Preview: [image](../public/media/2026-selects/12-15-26-morning-419380f4.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/100 · 125
+- Blurb: Pending
+
+### 003 — 12-16-26-Master-26.png
+- File: `Photography/2026 Selects/12-16-26-Master-26.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-master-26-e23de840.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/100 · 64
+- Blurb: Pending
+
+### 004 — 12-16-26-Master-29.png
+- File: `Photography/2026 Selects/12-16-26-Master-29.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-master-29-dd9f4bda.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/640 · 80
+- Blurb: Pending
+
+### 005 — 12-16-26-Master-44.png
+- File: `Photography/2026 Selects/12-16-26-Master-44.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-master-44-10c52e13.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/320 · 800
+- Blurb: Pending
+
+### 006 — 12-16-26-Master-52.png
+- File: `Photography/2026 Selects/12-16-26-Master-52.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-master-52-47b746ba.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/100 · 2500
+- Blurb: Pending
+
+### 007 — 12-16-26-Master-55.png
+- File: `Photography/2026 Selects/12-16-26-Master-55.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-master-55-fffe7768.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/100 · 1250
+- Blurb: Pending
+
+### 008 — 12-16-26-Master-73.png
+- File: `Photography/2026 Selects/12-16-26-Master-73.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-master-73-757ff687.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/320 · 1600
+- Blurb: Pending
+
+### 009 — 12-16-26-sensoji-6.png
+- File: `Photography/2026 Selects/12-16-26-sensoji-6.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-sensoji-6-079d3a00.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/40 · 1250
+- Blurb: Pending
+
+### 010 — 12-16-26-sensoji.png
+- File: `Photography/2026 Selects/12-16-26-sensoji.png`
+- Preview: [image](../public/media/2026-selects/12-16-26-sensoji-6d239783.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/80 · 500
+- Blurb: Pending
+
+### 011 — 12_17_26-19.png
+- File: `Photography/2026 Selects/12_17_26-19.png`
+- Preview: [image](../public/media/2026-selects/12-17-26-19-36982fb8.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/80 · 400
+- Blurb: Pending
+
+### 012 — 12_17_26-34.png
+- File: `Photography/2026 Selects/12_17_26-34.png`
+- Preview: [image](../public/media/2026-selects/12-17-26-34-f9e1d4c8.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/50 · 100
+- Blurb: Pending
+
+### 013 — 12_17_26-7.png
+- File: `Photography/2026 Selects/12_17_26-7.png`
+- Preview: [image](../public/media/2026-selects/12-17-26-7-ada5190b.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/1000 · 3200
+- Blurb: Pending
+
+### 014 — 12_18_26-Kanazawa-12.png
+- File: `Photography/2026 Selects/12_18_26-Kanazawa-12.png`
+- Preview: [image](../public/media/2026-selects/12-18-26-kanazawa-12-edd71374.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/200 · 1000
+- Blurb: Pending
+
+### 015 — 12_18_26-Kanazawa-31.png
+- File: `Photography/2026 Selects/12_18_26-Kanazawa-31.png`
+- Preview: [image](../public/media/2026-selects/12-18-26-kanazawa-31-f1125d7c.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/5 · 50
+- Blurb: Pending
+
+### 016 — 12_18_26-Kanazawa-6.png
+- File: `Photography/2026 Selects/12_18_26-Kanazawa-6.png`
+- Preview: [image](../public/media/2026-selects/12-18-26-kanazawa-6-294c5510.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/200 · 500
+- Blurb: Pending
+
+### 017 — _TK76654.JPG
 - File: `Photography/2026 Selects/_TK76654.JPG`
 - Preview: [image](../public/media/2026-selects/tk76654-7d71dfff.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024                             · 24.0 mm · f/3.2 · 1/320 · 6400
 - Blurb: Pending
 
-### 002 — _TK77940.jpg
+### 018 — _TK77940.jpg
 - File: `Photography/2026 Selects/_TK77940.jpg`
 - Preview: [image](../public/media/2026-selects/tk77940-9b0adfd5.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/5.6 · 1/1250 · 160
 - Blurb: Pending
 
-### 003 — _TK77954.jpg
+### 019 — _TK77954.jpg
 - File: `Photography/2026 Selects/_TK77954.jpg`
 - Preview: [image](../public/media/2026-selects/tk77954-15722a53.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/5.6 · 1/1250 · 160
 - Blurb: Pending
 
-### 004 — _TK77968.jpg
+### 020 — _TK77968.jpg
 - File: `Photography/2026 Selects/_TK77968.jpg`
 - Preview: [image](../public/media/2026-selects/tk77968-04dff1f8.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/5.6 · 1/640 · 160
 - Blurb: Pending
 
-### 005 — _TK77972.jpg
+### 021 — _TK77972.jpg
 - File: `Photography/2026 Selects/_TK77972.jpg`
 - Preview: [image](../public/media/2026-selects/tk77972-89099f14.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/5.6 · 1/800 · 160
 - Blurb: Pending
 
-### 006 — _TK78093.jpg
+### 022 — _TK78093.jpg
 - File: `Photography/2026 Selects/_TK78093.jpg`
 - Preview: [image](../public/media/2026-selects/tk78093-c1b47e0f.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 34.0 mm · f/8.0 · 1/320 · 160
 - Blurb: Pending
 
-### 007 — _TK78107.jpg
+### 023 — _TK78107.jpg
 - File: `Photography/2026 Selects/_TK78107.jpg`
 - Preview: [image](../public/media/2026-selects/tk78107-51f6b7ba.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 48.0 mm · f/8.0 · 1/1000 · 400
 - Blurb: Pending
 
-### 008 — _TK78329.JPG
+### 024 — _TK78329.JPG
 - File: `Photography/2026 Selects/_TK78329.JPG`
 - Preview: [image](../public/media/2026-selects/tk78329-056e93de.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 0.0 mm · f/0 · 1/30 · 200
 - Blurb: Pending
 
-### 009 — _TK78759.png
+### 025 — _TK78759.png
 - File: `Photography/2026 Selects/_TK78759.png`
 - Preview: [image](../public/media/2026-selects/tk78759-ed39d47b.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 66.0 mm · f/2.8 · 1/500 · 100
 - Blurb: Pending
 
-### 010 — aowfjweaiofaewjf.png
+### 026 — aowfjweaiofaewjf.png
 - File: `Photography/2026 Selects/aowfjweaiofaewjf.png`
 - Preview: [image](../public/media/2026-selects/aowfjweaiofaewjf-2e3bd14b.webp)
 - Location: Pending
 - Settings: Not embedded
 - Blurb: Pending
 
-### 011 — beachbirds.png
+### 027 — beachbirds.png
 - File: `Photography/2026 Selects/beachbirds.png`
 - Preview: [image](../public/media/2026-selects/beachbirds-95e5d5eb.webp)
 - Location: Pending
 - Settings: Not embedded
 - Blurb: Pending
 
-### 012 — der.png
+### 028 — chi11_23_26-6.png
+- File: `Photography/2026 Selects/chi11_23_26-6.png`
+- Preview: [image](../public/media/2026-selects/chi11-23-26-6-a09e2368.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/200 · 500
+- Blurb: Pending
+
+### 029 — der.png
 - File: `Photography/2026 Selects/der.png`
 - Preview: [image](../public/media/2026-selects/der-a20e01b4.webp)
 - Location: Pending
 - Settings: Not embedded
 - Blurb: Pending
 
-### 013 — ioafwjei.png
+### 030 — ioafwjei.png
 - File: `Photography/2026 Selects/ioafwjei.png`
 - Preview: [image](../public/media/2026-selects/ioafwjei-bd2c7bf9.webp)
 - Location: Pending
 - Settings: Not embedded
 - Blurb: Pending
 
-### 014 — lakefill-37.jpg
+### 031 — jp12_14_26-plane-2.png
+- File: `Photography/2026 Selects/jp12_14_26-plane-2.png`
+- Preview: [image](../public/media/2026-selects/jp12-14-26-plane-2-0e682b10.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/320 · 80
+- Blurb: Pending
+
+### 032 — jp12_15_26.png
+- File: `Photography/2026 Selects/jp12_15_26.png`
+- Preview: [image](../public/media/2026-selects/jp12-15-26-bc40e171.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 0.3 · 200
+- Blurb: Pending
+
+### 033 — jp12_16_26-master.png
+- File: `Photography/2026 Selects/jp12_16_26-master.png`
+- Preview: [image](../public/media/2026-selects/jp12-16-26-master-daf93485.webp)
+- Location: Pending
+- Settings: Panasonic DC-S5 · 1/1250 · 50
+- Blurb: Pending
+
+### 034 — lakefill-37.jpg
 - File: `Photography/2026 Selects/lakefill-37.jpg`
 - Preview: [image](../public/media/2026-selects/lakefill-37-f288abef.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/5.0 · 1/100 · 250
 - Blurb: Pending
 
-### 015 — marcodj-098.jpg
+### 035 — marcodj-098.jpg
 - File: `Photography/2026 Selects/marcodj-098.jpg`
 - Preview: [image](../public/media/2026-selects/marcodj-098-84d9e6d0.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/5.0 · 1/320 · 400
 - Blurb: Pending
 
-### 016 — marcodj-103.jpg
+### 036 — marcodj-103.jpg
 - File: `Photography/2026 Selects/marcodj-103.jpg`
 - Preview: [image](../public/media/2026-selects/marcodj-103-756ffc72.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 44.0 mm · f/9.0 · 1/200 · 2500
 - Blurb: Pending
 
-### 017 — marcodj-80.jpg
+### 037 — marcodj-80.jpg
 - File: `Photography/2026 Selects/marcodj-80.jpg`
 - Preview: [image](../public/media/2026-selects/marcodj-80-f4f8bfd8.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/5.6 · 1/1250 · 200
 - Blurb: Pending
 
-### 018 — montereyseptempber-11.png
+### 038 — montereyseptempber-11.png
 - File: `Photography/2026 Selects/montereyseptempber-11.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-11-71fa60c9.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/2.8 · 1/800 · 200
 - Blurb: Pending
 
-### 019 — montereyseptempber-13.png
+### 039 — montereyseptempber-13.png
 - File: `Photography/2026 Selects/montereyseptempber-13.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-13-11ab06e1.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/2.8 · 1/3200 · 200
 - Blurb: Pending
 
-### 020 — montereyseptempber-14.png
+### 040 — montereyseptempber-14.png
 - File: `Photography/2026 Selects/montereyseptempber-14.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-14-230e598d.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/3.5 · 1/800 · 80
 - Blurb: Pending
 
-### 021 — montereyseptempber-2.png
+### 041 — montereyseptempber-2.png
 - File: `Photography/2026 Selects/montereyseptempber-2.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-2-2a549317.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/2.8 · 1/500 · 80
 - Blurb: Pending
 
-### 022 — montereyseptempber-20.png
+### 042 — montereyseptempber-20.png
 - File: `Photography/2026 Selects/montereyseptempber-20.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-20-6fe5b460.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/2.8 · 1/2500 · 125
 - Blurb: Pending
 
-### 023 — montereyseptempber-24.png
+### 043 — montereyseptempber-24.png
 - File: `Photography/2026 Selects/montereyseptempber-24.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-24-1b150f28.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/2.8 · 1/6400 · 250
 - Blurb: Pending
 
-### 024 — montereyseptempber-37.png
+### 044 — montereyseptempber-37.png
 - File: `Photography/2026 Selects/montereyseptempber-37.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-37-478eeb8e.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/2.8 · 1/500 · 50
 - Blurb: Pending
 
-### 025 — montereyseptempber-41.png
+### 045 — montereyseptempber-41.png
 - File: `Photography/2026 Selects/montereyseptempber-41.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-41-a5cb5435.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/5.6 · 1/200 · 80
 - Blurb: Pending
 
-### 026 — montereyseptempber-44.png
+### 046 — montereyseptempber-44.png
 - File: `Photography/2026 Selects/montereyseptempber-44.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-44-fa85b276.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 26.0 mm · f/4.0 · 1/640 · 100
 - Blurb: Pending
 
-### 027 — montereyseptempber-48.png
+### 047 — montereyseptempber-48.png
 - File: `Photography/2026 Selects/montereyseptempber-48.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-48-2d7b19a7.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 37.0 mm · f/5.0 · 1/160 · 100
 - Blurb: Pending
 
-### 028 — montereyseptempber-56.png
+### 048 — montereyseptempber-56.png
 - File: `Photography/2026 Selects/montereyseptempber-56.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-56-af30d1c0.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 37.0 mm · f/2.8 · 1/2500 · 320
 - Blurb: Pending
 
-### 029 — montereyseptempber-6.png
+### 049 — montereyseptempber-6.png
 - File: `Photography/2026 Selects/montereyseptempber-6.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-6-5bd07869.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 70.0 mm · f/3.5 · 1/1000 · 80
 - Blurb: Pending
 
-### 030 — montereyseptempber-73.png
+### 050 — montereyseptempber-73.png
 - File: `Photography/2026 Selects/montereyseptempber-73.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-73-291e5556.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/3.2 · 1/320 · 160
 - Blurb: Pending
 
-### 031 — montereyseptempber-8.png
+### 051 — montereyseptempber-8.png
 - File: `Photography/2026 Selects/montereyseptempber-8.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-8-e96a2b6f.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/2.8 · 1/320 · 320
 - Blurb: Pending
 
-### 032 — montereyseptempber-83.png
+### 052 — montereyseptempber-83.png
 - File: `Photography/2026 Selects/montereyseptempber-83.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-83-937ca7e1.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/5.0 · 1/640 · 125
 - Blurb: Pending
 
-### 033 — montereyseptempber-85.png
+### 053 — montereyseptempber-85.png
 - File: `Photography/2026 Selects/montereyseptempber-85.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-85-8ba1cf35.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/5.0 · 1/640 · 125
 - Blurb: Pending
 
-### 034 — montereyseptempber-9.png
+### 054 — montereyseptempber-9.png
 - File: `Photography/2026 Selects/montereyseptempber-9.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-9-e2888ada.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/2.8 · 1/60 · 640
 - Blurb: Pending
 
-### 035 — montereyseptempber.png
+### 055 — montereyseptempber.png
 - File: `Photography/2026 Selects/montereyseptempber.png`
 - Preview: [image](../public/media/2026-selects/montereyseptempber-8fc68bb1.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 24.0 mm · f/3.5 · 1/800 · 80
 - Blurb: Pending
 
-### 036 — mttam-149.png
+### 056 — mttam-149.png
 - File: `Photography/2026 Selects/mttam-149.png`
 - Preview: [image](../public/media/2026-selects/mttam-149-3fcd7d88.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II
 - Blurb: Pending
 
-### 037 — mttam-2.png
+### 057 — mttam-2.png
 - File: `Photography/2026 Selects/mttam-2.png`
 - Preview: [image](../public/media/2026-selects/mttam-2-30a9f825.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II | Art 024 · 32.0 mm · f/2.8 · 1/1000 · 125
 - Blurb: Pending
 
-### 038 — photo1.png
+### 058 — photo1.png
 - File: `Photography/2026 Selects/photo1.png`
 - Preview: [image](../public/media/2026-selects/photo1-a3220043.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II
 - Blurb: Pending
 
-### 039 — photo2.png
+### 059 — photo2.png
 - File: `Photography/2026 Selects/photo2.png`
 - Preview: [image](../public/media/2026-selects/photo2-c460861a.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II
 - Blurb: Pending
 
-### 040 — photo5.png
+### 060 — photo5.png
 - File: `Photography/2026 Selects/photo5.png`
 - Preview: [image](../public/media/2026-selects/photo5-cc4666fb.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II
 - Blurb: Pending
 
-### 041 — phototoo.png
+### 061 — phototoo.png
 - File: `Photography/2026 Selects/phototoo.png`
 - Preview: [image](../public/media/2026-selects/phototoo-5ee03621.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II
 - Blurb: Pending
 
-### 042 — phtoeoee.png
+### 062 — phtoeoee.png
 - File: `Photography/2026 Selects/phtoeoee.png`
 - Preview: [image](../public/media/2026-selects/phtoeoee-81811e17.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II
 - Blurb: Pending
 
-### 043 — sf 8-12-18.png
+### 063 — sf 8-12-18.png
 - File: `Photography/2026 Selects/sf 8-12-18.png`
 - Preview: [image](../public/media/2026-selects/sf-8-12-18-1a2f89ed.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 24-70mm F2.8 DG DN II · 1/1000 · 125
 - Blurb: Pending
 
-### 044 — sf 8-12-28.png
+### 064 — sf 8-12-28.png
 - File: `Photography/2026 Selects/sf 8-12-28.png`
 - Preview: [image](../public/media/2026-selects/sf-8-12-28-030a0690.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/640 · 50
 - Blurb: Pending
 
-### 045 — sf 8-12-7.png
+### 065 — sf 8-12-7.png
 - File: `Photography/2026 Selects/sf 8-12-7.png`
 - Preview: [image](../public/media/2026-selects/sf-8-12-7-6739d009.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/3200 · 125
 - Blurb: Pending
 
-### 046 — test-2.png
+### 066 — test-2.png
 - File: `Photography/2026 Selects/test-2.png`
 - Preview: [image](../public/media/2026-selects/test-2-2556462d.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/4000 · 125
 - Blurb: Pending
 
-### 047 — test-3.png
+### 067 — test-3.png
 - File: `Photography/2026 Selects/test-3.png`
 - Preview: [image](../public/media/2026-selects/test-3-334381a2.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/8000 · 320
 - Blurb: Pending
 
-### 048 — Untitled-10.png
+### 068 — Untitled-10.png
 - File: `Photography/2026 Selects/Untitled-10.png`
 - Preview: [image](../public/media/2026-selects/untitled-10-a1053a9f.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/1000 · 100
 - Blurb: Pending
 
-### 049 — Untitled-47.png
+### 069 — Untitled-47.png
 - File: `Photography/2026 Selects/Untitled-47.png`
 - Preview: [image](../public/media/2026-selects/untitled-47-fa353d19.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/2500 · 100
 - Blurb: Pending
 
-### 050 — Untitled-59.png
+### 070 — Untitled-59.png
 - File: `Photography/2026 Selects/Untitled-59.png`
 - Preview: [image](../public/media/2026-selects/untitled-59-501590a5.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/640 · 100
 - Blurb: Pending
 
-### 051 — video-14.png
+### 071 — video-14.png
 - File: `Photography/2026 Selects/video-14.png`
 - Preview: [image](../public/media/2026-selects/video-14-cff7f545.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/5000 · 125
 - Blurb: Pending
 
-### 052 — video-16.png
+### 072 — video-16.png
 - File: `Photography/2026 Selects/video-16.png`
 - Preview: [image](../public/media/2026-selects/video-16-ed338db0.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/5000 · 125
 - Blurb: Pending
 
-### 053 — video-2.png
+### 073 — video-2.png
 - File: `Photography/2026 Selects/video-2.png`
 - Preview: [image](../public/media/2026-selects/video-2-71d3efe1.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/2500 · 125
 - Blurb: Pending
 
-### 054 — video-31.jpeg
+### 074 — video-31.jpeg
 - File: `Photography/2026 Selects/video-31.jpeg`
 - Preview: [image](../public/media/2026-selects/video-31-705b230e.webp)
 - Location: Pending
 - Settings: Panasonic DC-S5 · 1/8000 · 400
 - Blurb: Pending
 
-### 055 — video.png
+### 075 — video.png
 - File: `Photography/2026 Selects/video.png`
 - Preview: [image](../public/media/2026-selects/video-eb928170.webp)
 - Location: Pending
