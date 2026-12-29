@@ -13,6 +13,15 @@
   "cvUrl": "/Travis-Kim-CV.pdf",
   "news": [
     {
+      "date": "December 2026",
+      "text": "Presented “Measuring the POWER-Seeking of LLM Agents with Attainable Utility” at SPAR Demo Day.",
+      "url": "https://docs.google.com/presentation/d/1wIXmYDeuayW_VAsnjoKDmxZ8iC7fZTKYoTh533LDzGo/edit?usp=sharing",
+      "linkText": "Measuring the POWER-Seeking of LLM Agents with Attainable Utility",
+      "hoverText": "",
+      "hoverNote": "",
+      "links": []
+    },
+    {
       "date": "November 2026",
       "text": "Abstract on neural responses to human vs. voice-cloned speech accepted for a poster presentation at the 2027 ARO MidWinter Meeting in San Francisco.",
       "url": "/research/#voice-clones",
@@ -73,9 +82,9 @@
     },
     {
       "date": "September 2026",
-      "text": "Accepted as a Research Fellow at SPAR Research for project Alignment without Personas mentored by Matthew Khoriaty.",
-      "url": "https://sparai.org/projects/f26/rec5lzq8haUmA56sY/#mentor-matthew-khoriaty",
-      "linkText": "Alignment without Personas",
+      "text": "Accepted as a Research Fellow at SPAR Research for project “Measuring the POWER-Seeking of LLM Agents with Attainable Utility,” mentored by Matthew Khoriaty.",
+      "url": "/research/#power-seeking",
+      "linkText": "Measuring the POWER-Seeking of LLM Agents with Attainable Utility",
       "hoverText": "",
       "hoverNote": "",
       "links": []
@@ -219,13 +228,18 @@
       "publicationNote": ""
     },
     {
-      "id": "alignment-without-personas",
-      "title": "LLM Power Seeking and Impact Measurements Using Information from Future Tasks",
+      "id": "power-seeking",
+      "title": "Measuring the POWER-Seeking of LLM Agents with Attainable Utility",
       "status": "Ongoing",
       "start": "2026-09",
       "end": "",
-      "authors": [],
-      "credit": "SPAR Research mentored by Matthew Khoriaty",
+      "authors": [
+        "Travis Kim",
+        "Peyton Li",
+        "Arya Pasumarthi",
+        "Matthew Khoriaty"
+      ],
+      "credit": "SPAR Research, mentored by Matthew Khoriaty",
       "image": "/media/research/alignment-without-personas-8a0cf1b0.webp",
       "coverFit": "",
       "description": "",
@@ -233,12 +247,49 @@
       "linkLabel": "Midterm report",
       "links": [
         {
+          "label": "SPAR Demo Day poster",
+          "url": "https://docs.google.com/presentation/d/1wIXmYDeuayW_VAsnjoKDmxZ8iC7fZTKYoTh533LDzGo/edit?usp=sharing",
+          "description": ""
+        },
+        {
           "label": "Project description",
           "url": "",
-          "description": "Building an empirical power (ability to achieve a wide variety of actions) measurement framework durable across multiple agentic LLM tasks and environments to address long-horizon misalignment with the theory of change that RL against swings in impact will lead to a meek, misalignment avoidant model."
+          "description": "Translated POWER measurements from Alex Turner’s work on Markov Decision Processes to those on agentic LLMs supporting a concrete measurement of power-seeking and instrumentally convergent behavior designed to be resistant to eval awareness, sandbagging, and covert power-seeking behaviors. Coordinated POWER measurement method across various environments, including a way to generate auxiliary goals (which are sampled to measure POWER) adaptable across environments, demonstrating that monitors given only POWER differences caught over 60% of powerful target runs compared to 2.5–50% with other monitors. Presented findings at SPAR Demo Day, 19 Dec 2026."
         }
       ],
-      "publicationNote": ""
+      "publicationNote": "",
+      "affiliations": [
+        "Northwestern University AI Safety and Governance Group",
+        "MIT",
+        "Wisconsin AI Safety Initiative",
+        "Redwood Research"
+      ],
+      "figures": [
+        {
+          "src": "/media/research/power-method.webp",
+          "width": 1000,
+          "height": 551,
+          "wide": false,
+          "alt": "Diagram: at two points along the agent’s main task, several rollouts branch off into an auxiliary task distribution.",
+          "caption": "*Measuring POWER along a trajectory.* At points along the agent’s main task, we branch off and have it attempt a sample of auxiliary tasks. The more of them it can complete from a given point, the more POWER it has there."
+        },
+        {
+          "src": "/media/research/power-equation.webp",
+          "width": 1498,
+          "height": 318,
+          "wide": false,
+          "alt": "Equation: estimated POWER of policy π at state s with horizon H is the average, over 30 sampled auxiliary goals, of the probability that π completes each goal within H steps starting at s.",
+          "caption": "*Estimating POWER.* We average the agent’s probability of completing each of 30 sampled auxiliary goals within H steps, starting from state s. Thirty is the pilot’s choice, not a required number."
+        },
+        {
+          "src": "/media/research/power-monitors.webp",
+          "width": 1419,
+          "height": 1190,
+          "wide": true,
+          "alt": "Bar chart and ROC curves comparing four monitor models under four setups. Given only the power difference, monitors catch 62.5, 62.5, 62.5, and 65 percent of prepare runs at 5 percent false positives; all other setups catch 2.5 to 50 percent.",
+          "caption": "*POWER as a monitoring signal.* Across 40 prepare runs and 40 honest runs, monitors given only the POWER difference caught 62.5–65% of prepare runs at a 5% false-positive rate. Monitors reading only the transcript caught 5–47.5%, and EaE monitors caught 2.5–20% on their own and 2.5–50% with the POWER hint added. The POWER difference by itself, with no monitor, caught 62.5% (AUROC .87)."
+        }
+      ]
     },
     {
       "id": "blurring-cyborgs",
