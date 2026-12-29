@@ -14,15 +14,6 @@
   "news": [
     {
       "date": "December 2026",
-      "text": "Presented “Measuring the POWER-Seeking of LLM Agents with Attainable Utility” at SPAR Demo Day.",
-      "url": "https://docs.google.com/presentation/d/1wIXmYDeuayW_VAsnjoKDmxZ8iC7fZTKYoTh533LDzGo/edit?usp=sharing",
-      "linkText": "Measuring the POWER-Seeking of LLM Agents with Attainable Utility",
-      "hoverText": "",
-      "hoverNote": "",
-      "links": []
-    },
-    {
-      "date": "December 2026",
       "text": "Completed BlueDot Impact's AGI Strategy and Technical AI Safety courses and earned certificates for both.",
       "url": "",
       "linkText": "",
