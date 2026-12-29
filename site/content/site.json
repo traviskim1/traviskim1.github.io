@@ -223,7 +223,7 @@
     },
     {
       "id": "dialectical-activities",
-      "title": "Dialectical Search",
+      "title": "Dialectical Runway",
       "status": "Ongoing",
       "start": "2026-09",
       "end": "",
@@ -232,6 +232,10 @@
       "image": "/media/research/dialectical-activities-443e7270.webp",
       "coverFit": "",
       "links": [
+        {
+          "label": "Paper",
+          "url": "/papers/Dialectical-Runway.pdf"
+        },
         {
           "label": "DTR project page",
           "url": "https://dtr.northwestern.edu/projects/rec18jMqQo3WL9gr3"
@@ -320,6 +324,16 @@
         {
           "label": "Project proposal",
           "url": "https://docs.google.com/document/d/1bTVOOXH_dA5z2c9nflhJ2EqUFR8raLbEyQpHTSd9FLo/edit?usp=sharing"
+        },
+        {
+          "label": "Draft: Chapter 0",
+          "url": "/papers/Blurring-Cyborgs-Draft-Chapter-0.pdf",
+          "showLabel": true
+        },
+        {
+          "label": "Draft: Final chapter",
+          "url": "/papers/Blurring-Cyborgs-Draft-Final-Chapter.pdf",
+          "showLabel": true
         }
       ],
       "publicationNote": "",

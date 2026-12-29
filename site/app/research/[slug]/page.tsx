@@ -26,7 +26,7 @@ export default async function ResearchDetailPage({ params }: { params: Promise<{
       {item.affiliations && <p className="detail-affiliations">{item.affiliations.map((name, i) => <span key={name}>{i > 0 && ' · '}<sup>{i + 1}</sup>{name}</span>)}</p>}
       {item.credit && <p className="detail-affiliations">{item.credit}</p>}
       <p className="research-dates">{item.status} · {researchDates(item)}</p>
-      <div className="research-actions">{item.links.map(link => <a key={link.label} className="details-button" href={link.url} target="_blank" rel="noopener noreferrer"><LinkIcon label={link.label} size={16} />{link.label}</a>)}</div>
+      <div className="research-actions">{item.links.map(link => <a key={link.label} className="details-button" href={asset(link.url)} target="_blank" rel="noopener noreferrer"><LinkIcon label={link.label} size={16} />{link.label}</a>)}</div>
     </header>
     {showImage && <div className="detail-image" data-fit={item.coverFit || undefined}><Media src={item.image} alt={item.title} /></div>}
     {item.sections.map(section => <section key={section.title}><h2>{section.title}</h2>{section.text.split('\n\n').map((paragraph, i) => <p key={i}><RichText text={paragraph} /></p>)}</section>)}

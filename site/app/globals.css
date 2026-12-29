@@ -210,7 +210,7 @@ a.project-card:hover h2 { text-decoration: underline; text-underline-offset: 4px
 .detail-affiliations { font-size: 13px; line-height: 1.7; color: var(--muted-foreground); margin: 0 0 4px; }
 .research-detail header .research-dates { margin: 12px 0 20px; }
 .research-detail .research-actions { justify-content: center; }
-.research-detail .details-button { letter-spacing: .04em; text-transform: none; font-size: 13px; padding: 0 20px; }
+.research-detail .details-button, .details-button.link-button { letter-spacing: .04em; text-transform: none; font-size: 13px; padding: 0 20px; }
 .detail-image { max-width: 520px; aspect-ratio: 3/2; margin: 0 auto 42px; background: #f2f3ef; border-radius: 3px; overflow: hidden; }
 .detail-image .media-image { object-fit: contain; padding: 24px; }
 .detail-image[data-fit='full'] { aspect-ratio: auto; border: 1px solid var(--border); }
